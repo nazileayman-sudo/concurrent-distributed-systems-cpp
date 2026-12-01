@@ -1,0 +1,38 @@
+﻿# Build
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Docs generated
+doc_doxygen/
+html/
+latex/
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Logs
+*.log
