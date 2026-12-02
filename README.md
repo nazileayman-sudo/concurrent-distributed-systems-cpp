@@ -20,20 +20,24 @@ g++ -std=c++17 -pthread src/p1-semaphores/prodcons-FIFO.cpp include/scd.cpp -Iin
 For the MPI example you need an MPI implementation (`mpicxx`, `mpirun`):
 
 ```bash
-mpicxx -std=c++17 src/p3-mpi/mpi_exam_tartas.cpp -o mpi_exam
+mpicxx -std=c++17 src/p3-mpi/mpi_producer_consumer.cpp -o mpi_producer_consumer
 ```
 
 ## Run
 
 ```bash
 ./prodcons_fifo
-mpirun -np 4 ./mpi_exam
+mpirun -np 4 ./mpi_producer_consumer
 ```
 
 ## Notes
 
 The examples use POSIX threads and semaphores, so Linux or WSL is the easiest environment. The MPI part needs OpenMPI or MPICH installed.
 
+## Third-party code
+
+The `scd` semaphore and monitor utilities (`include/scd.*`, `src/p1-semaphores/scd.*`, `src/p2-monitors/scd.*`) are by Carlos Ureña and are licensed under the GNU General Public License, version 3 or later. Their original copyright and licence notices are retained. See [ATTRIBUTION.md](ATTRIBUTION.md).
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+GPL-3.0-or-later — see [LICENSE](LICENSE).

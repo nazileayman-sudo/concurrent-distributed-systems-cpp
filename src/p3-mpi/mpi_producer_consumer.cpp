@@ -1,9 +1,9 @@
 // -----------------------------------------------------------------------------
 //
-// Sistemas concurrentes y Distribuidos.
-// Práctica 3. EXAMEN
+// MPI Producer-Consumer Exercise
 //
-//
+// Message-passing implementation of a bounded producer-consumer buffer, with a
+// single producer, one buffer process and two consumers.
 //
 // -----------------------------------------------------------------------------                         
 
